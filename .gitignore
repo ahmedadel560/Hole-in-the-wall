@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+best_fit.mp4
+2
+26.3.1
+py
